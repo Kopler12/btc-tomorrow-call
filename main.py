@@ -3,22 +3,23 @@
 
 Writes tomorrow's BTC call (2026-12-09) to /output/entry.txt.
 
-The call was set at build time from live spot prices checked across three
-public sources (CoinGecko, Coinbase, Kraken): BTC was trading around
-$47,478-$47,515, pressed right against the 24h high of $47,535 after
-opening the day near $47,400. The range is tight ($47,364-$47,535), so the
-sharpest trade for tomorrow is the range-high breakout, not a range bet.
+Revised after a fresh live check: BTC was $47,061-$47,117 across Kraken,
+Coinbase and CoinGecko, down roughly $400 from the $47,543 day high after
+failing to hold the breakout the earlier call bet on. The day's range has
+widened to $45,846-$47,543, and the rejection at the top plus the drift
+lower says the sharpest trade for tomorrow is the fade, not chasing the
+ceiling again.
 
 The program itself needs no network at run time: it writes the call that
-was committed at build time.
+was committed at revision time.
 """
 
 import os
 
 ENTRY = (
-    "BTC breaks above $47,535 tomorrow and runs to $48,200 as the "
-    "range-high breakout triggers momentum buying and short covering. "
-    "Invalid if BTC closes an hour below $47,300."
+    "BTC got turned away at the $47,543 day high and is sliding toward "
+    "$47,100, so tomorrow it fades to $46,500 as sellers defend the "
+    "ceiling. Invalid if BTC closes an hour above $47,550."
 )
 
 
